@@ -29,12 +29,26 @@ h1 {
 }
 
 body {
-  font-family: "Open Sans", 'Montserrat', 'Helvetica Neue' sans-serif;
-  line-height: 1.6;
+  font-family: "Inter", sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
   background-color: $background-color;
   color: $text-color;
   margin: 0;
   padding: 0;
+}
+
+h1 {
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
 }
 
 header, footer {
@@ -54,7 +68,9 @@ footer {
 }
 
 .container {
-  max-width: 600px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
 }
 
 .project-item img {
@@ -128,7 +144,8 @@ footer {
 
 .profile-image, .project-image {
   border-radius: 8px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ // box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 15px 35px rgba(0,0,0,.12);
 }
 
 
@@ -176,8 +193,21 @@ footer {
   text-decoration: none;
 }
 
+//.gallery-item:hover {
+//  transform: scale(1.05); 
+//}
+
+.gallery-item {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all .3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
 .gallery-item:hover {
-  transform: scale(1.05); 
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,.12);
 }
 
 .project-image {
@@ -198,6 +228,29 @@ footer {
 .back-arrow:hover {
   color: #3a3f58; 
   transform: translateX(-4px);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  min-height: 70vh;
+}
+
+.hero img {
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.15);
+}
+
+.hero-text h1 {
+  margin-bottom: .5rem;
+}
+
+.hero-text p {
+  font-size: 1.25rem;
+  color: #64748b;
 }
 
 
