@@ -35,3 +35,6 @@ permalink: /projects/
 <a href="{{ "/7-Speaker-Dissection/" | relative_url }}">Speaker Dissection</a>
 
 <a href="{{ "/8-Heat-Sink-Analysis/" | relative_url }}">Heat Sink Analysis</a>
+
+<a href="{{ "/9-Ethical-Analysis-of-Boeing-737-MAX-8/" | relative_url }}">Ethical Analysis of Boeing 737 MAX-8</a>
+
