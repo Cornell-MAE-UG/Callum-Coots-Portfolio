@@ -38,3 +38,6 @@ permalink: /projects/
 
 <a href="{{ "/9-Ethical-Analysis-of-Boeing-737-MAX-8/" | relative_url }}">Ethical Analysis of Boeing 737 MAX-8</a>
 
+<a href="{{ "/10-Wind-Turbine-Design/" | relative_url }}">Wind Turbine Design</a>
+
+
