@@ -20,7 +20,7 @@ Figure 2: Our wind turbine being tested in a wind tunnel
 
 In order to test the turbine, we performed brake voltage sweeps at 4.0, 4.5, and 5.0 m/s wind speeds.  Then, we built power curves for each of the tested wind speeds, resulting in a max shaft power generation of 1.47 W at a wind speed of 5.0 m/s.  This was higher than the competing model blade in the lab, which achieved a max power of 0.38 W at 4.5 m/s wind speed.  Even at 4.5 m/s, our blade still outperformed the model blade with a max power of 0.98 W.  Therefore, we accomplished our goal of improving on the model blade design, which we did by 158 % at 4.5 m/s wind speed and 287 % using our true max shaft power.
 
-<img src="{{ '/assets/images/WT-asset-3.png' | relative_url }}" alt="Power Curves" width="400" height="300">
+<img src="{{ '/assets/images/WT-asset-3.png' | relative_url }}" alt="Power Curves" width="450" height="300">
 
 Figure 3: Power curves for our wind turbine at 4.0, 4.5, and 5.0 m/s wind speeds (built using MATLAB)
 
