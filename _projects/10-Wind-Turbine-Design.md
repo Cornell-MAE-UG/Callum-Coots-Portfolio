@@ -10,7 +10,7 @@ This project is for MAE 4272: Fluids and Heat Transfer Laboratory.  In a group o
 
 During our design process, we utilized a NACA 4412 airfoil cross section for our wind turbine blades.  This airfoil is cambered, and was chosen for its relatively high lift a low angles of attack, which is optimal for a small-scale, low windspeed environment such as our test environment.  We chose a quadratic pitch distribution from tip to tail in order to optimize angle of attack along the blade and focused on a decreasing chord length from base to tip to optimize the structural integrity of the blade.
 
-In order to test the blade, we performed brake voltage sweeps at 4.0, 4.5, and 5.0 m/s wind speeds.  Then, we built power curves for each of the tested wind speeds, resulting in a max shaft power generation of 1.47 W.  
+In order to test the blade, we performed brake voltage sweeps at 4.0, 4.5, and 5.0 m/s wind speeds.  Then, we built power curves for each of the tested wind speeds, resulting in a max shaft power generation of 1.47 W at a wind speed of 5.0 m/s.  This was higher than the competing model blade in the lab, which achieved a max power of 0.38 W at 4.5 m/s wind speed.  Even at 4.5 m/s, our blade still outperformed the model blade with a max power of 0.98 W.  Therefore, we accomplished out goal of improving on the model blade design, which we did by 158 % at 4.5 m/s wind speed and 287 % using our true max shaft power.
 
 
 
